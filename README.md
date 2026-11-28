@@ -6,6 +6,8 @@ InstaPose recommends poses for photography by finding reference photos taken in 
 
 Our workshop paper describes the original collection of **247,201 photographs**. We screened the collection again with **LLaVA-OneVision-Qwen2-7B-OV-HF**, a vision-language model, to catch images of minors that the earlier filters might have missed. We removed images the model flagged as potentially depicting minors. The updated image count is **in the 230,000s**.
 
+The original InstaPose release described in the paper is available as ten ZIP archives. [Download the original InstaPose dataset on Google Drive](https://drive.google.com/drive/folders/1j_4e3VyWzX_m_dqkzmum9J85oSMgcgwi?usp=drive_link).
+
 ## Request the updated dataset
 
 To request Google Drive access, email the authors using the contact information on the first page of the paper. Include the email address you use for Google Drive, or let us know if you would like us to share the dataset with your university email address. [Paper and author contact information (PDF)](https://openaccess.thecvf.com/content/ICCV2025W/SAUAFG/papers/Ji_InstaPose_Scene-Aware_Pose_Recommendation_via_Vision_Transformers_and_Diversity-Optimized_Reranking_ICCVW_2025_paper.pdf)
